@@ -14,7 +14,8 @@ const PORT = process.env.PORT || 5000;
 
 //middleware
 const path  = require("./routes/pickup");
-app.use("/pickup",path);
+app.use("/",path);
+
 
 
 const start =  async () => {

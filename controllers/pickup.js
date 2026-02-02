@@ -12,12 +12,26 @@ const homePage  =async  (req,res) =>{
     })
 }
 
-const testingPage  =async  (req,res) =>{
-    res.status(200).json({
-        pickup:"Testing Page Sucessfully configured"
-    })
-}
+const landingPage = async (req, res) => {
+   const banner = `
+   ______   __          ______   ______   ______  
+/\\  __ \\ /\\ \\        /\\  __ \\ /\\  __ \\ /\\  ___\\ 
+\\ \\  __/ \\ \\ \\____   \\ \\  __ \\\\ \\  __ \\\\ \\___  \\
+ \\ \\_\\    \\ \\_____\\   \\ \\_\\ \\_\\\\ \\_\\ \\_\\\\/\\_____\\
+  \\/_/     \\/_____/    \\/_/\\/_/ \\/_/\\/_/ \\/____/
+
+ [ PLaaS ] v1.0.0
+ -------------------------
+ > Status: Online
+ > Origin: Zotixxx
+ > Tools : Express/Node/Vercel
+ > Goal: Hitting every pickup line possible
+ > Source: Open Source
+ -------------------------
+    `
+    res.type('text/plain').send(banner);
+};
 
 module.exports = {
-    homePage,testingPage
-}
+    homePage,landingPage
+}   

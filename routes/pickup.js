@@ -2,10 +2,10 @@ const express = require("express");
 const router  = express.Router();
 
 const  {
-    homePage,testingPage
+    homePage,landingPage
 } = require("../controllers/pickup")
 
-router.route("/").get(homePage);
-router.route("/testing").get(testingPage);
+router.route("/").get(landingPage);
+router.route("/pickup").get(homePage);
 
 module.exports= router; 
